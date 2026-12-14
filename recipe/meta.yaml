@@ -1,5 +1,5 @@
 {% set name = "tox-gh" %}
-{% set version = "1.9.7" %}
+{% set version = "1.9.8" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/tox_gh-{{ version }}.tar.gz
-  sha256: 37423b5cf03e477d9bad5fd904731089774ece83a189f943942f3cebaacc5c76
+  sha256: 16c977f9a9dd7380abb4f5ea2295e5f39596f2bba951fc98c1bf3213f97fbe63
 
 build:
   noarch: python
