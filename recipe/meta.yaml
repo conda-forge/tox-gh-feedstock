@@ -21,7 +21,8 @@ requirements:
     - hatchling >=1.32.4
     - hatch-fancy-pypi-readme >=25.1
     - pip
-    - python-sbom >=0.1.2
+    - python-sbom >=0.6.0
+    - python-sbom-backend >=0.1
   run:
     - python >={{ python_min }}
     - tox >=4.64.7
